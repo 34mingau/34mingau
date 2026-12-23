@@ -9,7 +9,7 @@ I'm a developer passionate about technology, software development, and creating 
 ### 🚀 Languages & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,py,ts&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cs,cpp,py,ts&theme=dark" alt="C#, C++, Python and TypeScript" />
 </p>
 
 ---
@@ -17,8 +17,8 @@ I'm a developer passionate about technology, software development, and creating 
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=34mingau&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=34mingau&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=34mingau&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=34mingau&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
 
 ---
@@ -35,13 +35,13 @@ I'm a developer passionate about technology, software development, and creating 
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=34mingau&theme=tokyo-night&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=34mingau&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer" width="100%" alt="Footer" />
 </p>
 
 <p align="center">
