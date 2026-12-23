@@ -8,20 +8,18 @@ I'm a developer passionate about technology, software development, and creating 
 
 ### 🚀 Languages & Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=cs,cpp,py,ts](https://skillicons.dev/icons?i=cs,cpp,py,ts)" />
-\</p>
-
-- **C#** — Application development and programming.
-- **C++** — Performance-focused programming and systems.
-- **Python** — Automation, scripting, and backend development.
-- **TypeScript** — Modern applications and web development.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,cpp,py,ts&theme=dark" />
+</p>
 
 ---
 
 ### 📊 GitHub Statistics
 
-\<p>   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Xmingau&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Xmingau\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Xmingau&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Xmingau\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=34mingau&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=34mingau&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
@@ -34,10 +32,18 @@ I'm a developer passionate about technology, software development, and creating 
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=6C63FF\&height=100\&section=footer)" />
-\</p>
+### 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \*\*Thanks for visiting my profile!\*\*
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=34mingau&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer" width="100%" />
+</p>
+
+<p align="center">
+  <b>Thanks for visiting my profile! 🚀</b>
+</p>
