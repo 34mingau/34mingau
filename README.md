@@ -25,7 +25,7 @@ I'm a developer passionate about technology, software development, and creating 
 
 ### ⚡ About Me
 
-- 💻 3 years of programming experience.
+- 💻 2 years of programming experience.
 - 🛠️ Working with C#, C++, Python and TypeScript.
 - 🚀 Always building, experimenting and improving.
 - 🎯 Focused on learning and developing new projects.
